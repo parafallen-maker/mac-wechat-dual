@@ -4,6 +4,8 @@
 
 只需**复制粘贴 1 行命令**，10 秒生成「**微信2**」，以后主微信升级时「微信2」**后台全自动跟着更新**。
 
+![三步快速上手](./docs/three-steps.png)
+
 ---
 
 ## ✨ 为什么用这个方案？
@@ -34,6 +36,8 @@ curl -fsSL https://raw.githubusercontent.com/parafallen-maker/mac-wechat-dual/ma
 2. 在屏幕底部的程序坞（Dock 栏）右键点击「**微信2**」图标 → **选项** → **在程序坞中保留**。
 
 **搞定！以后再也不用管它了！** 🎉
+
+![终端一键运行画面](./docs/live-install.png)
 
 ---
 
